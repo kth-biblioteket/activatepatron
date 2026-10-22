@@ -3,7 +3,11 @@ header('Content-Type: application/json; charset=utf-8');
 require('config.php.inc'); //innehåller API-KEY.
 
 //inkluderar hjälpklass för mailfunktioner
-require_once($_SERVER['DOCUMENT_ROOT'] .  '/PHPMailer/PHPMailerAutoload.php');
+require_once($_SERVER['DOCUMENT_ROOT'] . '/PHPMailer/src/Exception.php');
+require_once($_SERVER['DOCUMENT_ROOT'] . '/PHPMailer/src/PHPMailer.php');
+require_once($_SERVER['DOCUMENT_ROOT'] . '/PHPMailer/src/SMTP.php');
+
+use PHPMailer\PHPMailer\PHPMailer;
 
 if (!isset($_SESSION)) {
 	session_start();
