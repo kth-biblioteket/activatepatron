@@ -82,6 +82,7 @@ if (!function_exists('json_decode')) {
  * Please note this class stores nonces by default in $_SESSION['openid_connect_nonce']
  *
  */
+#[\AllowDynamicProperties]
 class OpenIDConnectClient
 {
 
