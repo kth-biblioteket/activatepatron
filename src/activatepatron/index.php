@@ -33,7 +33,7 @@ if (!empty($_GET["language"])) {
 		<script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
 		<script type="text/javascript" src="js/jquery.validate.min.js"></script>
 		<script type="text/javascript" src="js/jquery.placeholder.js"></script>
-		<script type="text/javascript" src="js/activatepatron.js?version=1"></script>
+		<script type="text/javascript" src="js/activatepatron.js?version=2"></script>
 
 		<!-- Figtree -->
 		<link rel="preconnect" href="https://fonts.googleapis.com">
