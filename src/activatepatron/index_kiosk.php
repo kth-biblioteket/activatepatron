@@ -196,12 +196,10 @@ if (!empty($_GET["lang"])) {
 								</div>
 							</div>
             			</div>
-						<div class="activatedtext alert alert-info">
-							<?php echo $activatedtext;?>
-						</div>
-						<div class="activationtext alert alert-success">
-							<?php echo $activationtext;?>
-						</div>
+						<template id="activatedtpl"><?php echo $activatedtext;?></template>
+<div class="activatedtext alert alert-info"></div>
+						<template id="activationtpl"><?php echo $activationtext;?></template>
+<div class="activationtext alert alert-success"></div>
 						<?php echo $userterms;?>
 					</div>
 				</article>

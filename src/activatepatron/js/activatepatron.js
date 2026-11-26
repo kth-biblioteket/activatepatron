@@ -30,7 +30,7 @@ function ajaxinituser(language) {
 							$("#willing").hide();
 							$("#almapin").hide();
 							$('#activatepatron').show();
-							$('.activatedtext').show();
+							$('.activatedtext').html($('#activatedtpl').html()).show();
 						} else {
 							$("#activepatroninfo").hide();
 							$("#skicka").val(activatebuttontext);
@@ -94,7 +94,7 @@ function ajaxRequest(url) {
 						$("#willing").hide();
 						$("#almapin").hide();
 						$('#activatepatron').show();
-						$('.activationtext').show();
+						$('.activationtext').html($('#activationtpl').html()).show();
 					}					
 					else {
 						$("#activepatron").html('');
