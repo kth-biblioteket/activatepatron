@@ -236,11 +236,11 @@ Funktion som kollar om accepteraboxen är ikryssad och aktiverar skicka-knappen
 function activatesubmitbutton() {
 	if ($('#willingcheck').is(':checked')) {
 			$('#skicka').removeAttr('disabled');
-			$('#skicka').css("background-color","#B0C92B");
+			$('#skicka').css("background-color","#4f6b00");
 			$('#skicka').css("cursor","pointer");
 		} else {
 			$('#skicka').attr('disabled','disabled');
-			$('#skicka').css("background-color","grey");
+			$('#skicka').css("background-color","#595959");
 			$('#skicka').css("color","#ffffff");
 			$('#skicka').css("cursor","default");
 		}
