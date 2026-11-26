@@ -17,7 +17,7 @@ if (!empty($_GET["lang"])) {
 
 
 <!DOCTYPE html>
-<html>
+<html lang="<?php echo ($language == "sv") ? "sv" : "en"; ?>">
 	<head>
 		<?php if ($language == "sv") { ?>
 		<title>Aktivera ditt bibliotekskonto</title>
@@ -174,7 +174,7 @@ if (!empty($_GET["lang"])) {
 							<input id="almaid" name="almaid" type="hidden" value="">
 							<input id="isactivepatron" name="isactivepatron" type="hidden" value="">
 							<div id="almapin">
-								<label style="" class="bib_label" for="almapin">
+								<label style="" class="bib_label" for="almapinnumber">
 									<?php echo $pintext;?>
 								</label>
 							<div>
@@ -191,7 +191,7 @@ if (!empty($_GET["lang"])) {
 						<div id="myModal" class="1modal" tabindex="-1">
 							<div class="1modal-content">
 								<div id="loadingmessage">
-									<img src="images/ajax_loader_blue_512.gif"/>
+									<img src="images/ajax_loader_blue_512.gif" alt=""/>
 									<div id="modaltext" class="alert alert-danger"></div>
 								</div>
 							</div>

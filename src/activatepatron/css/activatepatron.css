@@ -76,7 +76,7 @@ input[type="button"] {
     -moz-border-radius: 10px;
     -webkit-border-radius: 10px;
     color: #ffffff;
-    background-color: #b0c92b !important; /* motverka hover visited från KTH-css */
+    background-color: #4f6b00 !important; /* motverka hover visited från KTH-css */
     min-width: 60px;
     font-weight: bold;
     height: 25px;
@@ -140,7 +140,7 @@ input[type="button"] {
 }
 
 #skicka {
-	background-color: grey;
+	background-color: #595959;
 	cursor: default;
 }
 
